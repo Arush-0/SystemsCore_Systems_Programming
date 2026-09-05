@@ -16,7 +16,7 @@ int main() {
 }
 ```
 
-# Question 3 
+# Question 3 - Name and Age Confirmation
 Program uses the supplied .S file to implement the required system-call functionality.
 The program asks the user for their name and age and then confirms whether the entered information is correct.
 The program performs the following steps:
@@ -32,7 +32,7 @@ Displays whether the information was confirmed.
 The program does not use the standard C/C++ libraries for input and output.
 Direct Linux system calls are used through the supplied assembly file.
 
-# Question 4
+# Question 4 - Dynamic Number of Names
 The program performs the following operations:
 Asks the user for the number of names.
 Checks whether the entered number is valid.
