@@ -86,13 +86,13 @@ public:
         long bytes = (long)count * sizeof(StudentInfo);
 
         students = (StudentInfo*)syscall6(
-            9,                  // mmap
-            0,                  // address
-            bytes,              // size
-            3,                  // read + write
-            34,                 // private + anonymous
-            -1,                 // no file
-            0                   // offset
+            9,                  
+            0,                  
+            bytes,              
+            3,                  
+            34,                 
+            -1,                 
+            0                   
         );
 
         if ((long)students < 0) {
@@ -133,9 +133,9 @@ public:
             long bytes = (long)count * sizeof(StudentInfo);
 
             syscall6(
-                11,                 // munmap
-                (long)students,     // address
-                bytes,              // size
+                11,                 
+                (long)students,     
+                bytes,             
                 0,
                 0,
                 0,
