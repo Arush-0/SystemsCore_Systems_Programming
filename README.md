@@ -14,7 +14,8 @@ The program is:
 int main() {
     return 0;
 }
-## Question 3 - Name and Age Confirmation
+```
+# Question 3 - Name and Age Confirmation
 In this question, I made a program that takes the user's name and age.
 The program first asks for the name and then asks for the age. After that, it displays the entered information and asks the user to confirm it using y or n.
 The program also checks if the user enters something other than y or n and asks again.
@@ -22,7 +23,7 @@ For input and output, I used the supplied basicIO files and the supplied .S file
 I did not use standard C/C++ input-output functions such as cin, cout, printf, or scanf.
 The program uses Linux system calls directly through the assembly file.
 
-## Question 4 - Dynamic Number of Names
+# Question 4 - Dynamic Number of Names
 In this question, I extended the previous program to work with multiple students.
 First, the program asks how many names the user wants to enter. It checks whether the entered number is valid and then allocates memory for that many students.
 For every student, the program takes the name and age and stores the information in the allocated memory.
@@ -31,7 +32,7 @@ A maximum limit of 100 students is used so that the program does not allocate mo
 I used C++ classes and objects to manage the student information.
 Memory is allocated using the Linux mmap system call through syscall6.
 
-## Question 5 - Changing the Number of Names
+# Question 5 - Changing the Number of Names
 In this question, I extended Question 4 so that the user can change the number of students after entering the information.
 If the user wants to change the number, the previously allocated memory is first released. Then the program asks for the new number of students, checks the input, and allocates memory again.
 The memory is released using the Linux munmap system call through syscall6.
