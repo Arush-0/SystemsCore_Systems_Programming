@@ -47,7 +47,7 @@ tested the suggested code before using it.
 # Understanding the Assignment
 Explain this assignment question in simple terms and tell me exactly what I need to implement.
 
-#Question 2
+# Question 2
 Give me the correct g++ command using -nostdlib and explain what each option does.
 
 # Question 3 - Coding Help
@@ -60,7 +60,7 @@ Review this code and tell me if I am accidentally using any standard C/C++ libra
 # Assembly and System Calls
 What is syscall3 and syscall6, and how are they being called from my C++ program?
 
-#Question 4 - Dynamic Memory
+# Question 4 - Dynamic Memory
 Help me extend this program so that the user can enter the number of students and memory is allocated dynamically for that many StudentInfo objects.
 Help me write a StudentList class that stores a dynamic number of StudentInfo objects and checks that the number of students does not exceed 100.
 
